@@ -10,4 +10,5 @@ shared-bootdir-helper
 oreo-cursors-git
 intune-portal-bin
 microsoft-identity-broker-bin
+microsoft-authentication-cli-bin
 linux-wifi-hotspot
